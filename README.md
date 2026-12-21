@@ -31,9 +31,9 @@ Building Telegram music bots, fast music APIs & Android apps — clean code, rea
 
 <div align="center">
 
-![Sudhanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aiindia046&show_icons=true&theme=radical&hide_border=true)
+![Sudhanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sudhanshusahu07&show_icons=true&theme=radical&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aiindia046&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sudhanshusahu07&layout=compact&theme=radical&hide_border=true)
 
 </div>
 
