@@ -67,6 +67,16 @@ Building Telegram music bots, fast music APIs & Android apps — clean code, rea
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/sudhanshusahu07/sudhanshusahu07/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+---
+
 ## 🤝 Connect
 
 <div align="center">
