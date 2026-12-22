@@ -18,6 +18,16 @@ Building Telegram music bots, fast music APIs & Android apps — clean code, rea
 
 ---
 
+## 👨‍💻 About Me
+
+- 🔭 Currently working on **Aarohi Music** — Telegram music bot, fast Go API & AI agent
+- 🌱 Currently learning **Go** and building faster backend APIs
+- 💬 Ask me about **Telegram bots, music APIs, Android apps & automation**
+- 📍 Based in **Darbhanga, Bihar, India**
+- ⚡ I build bots that play music while you chat — no fluff, just working code
+
+---
+
 ## 🚀 What I Build
 
 - 🎵 **[Aarohi Music Bot](https://github.com/sudhanshusahu07/aarohi-music)** — Telegram VC music bot with Live TV, Auto-DJ & fast play
@@ -27,9 +37,32 @@ Building Telegram music bots, fast music APIs & Android apps — clean code, rea
 
 ---
 
+## 🌟 Featured Projects
+
+<div align="center">
+
+[![Aarohi Music Bot](https://github-readme-stats.vercel.app/api/pin/?username=sudhanshusahu07&repo=aarohi-music&theme=radical&hide_border=true)](https://github.com/sudhanshusahu07/aarohi-music)
+[![Music Bot API](https://github-readme-stats.vercel.app/api/pin/?username=sudhanshusahu07&repo=music-bot-api&theme=radical&hide_border=true)](https://github.com/sudhanshusahu07/music-bot-api)
+
+</div>
+
+> 🔒 **Aarohi Music API (Go)** and the full **Aarohi Music Bot** source are private repos — the public **aarohi-music** repo above is the clean, shareable version.
+
+---
+
 ## 🛠️ Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=python,nodejs,go,linux,ubuntu,git,github,androidstudio,kotlin,vercel,telegram)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,nodejs,go,linux,ubuntu,git,github,androidstudio,kotlin,mongodb,vercel,telegram)](https://skillicons.dev)
+
+<div align="center">
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+</div>
 
 ---
 
@@ -37,7 +70,7 @@ Building Telegram music bots, fast music APIs & Android apps — clean code, rea
 
 <div align="center">
 
-![Sudhanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sudhanshusahu07&show_icons=true&theme=radical&hide_border=true)
+![Sudhanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sudhanshusahu07&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sudhanshusahu07&layout=compact&theme=radical&hide_border=true)
 
@@ -82,6 +115,16 @@ Building Telegram music bots, fast music APIs & Android apps — clean code, rea
 <div align="center">
 
 [![Telegram](https://img.shields.io/badge/Telegram-@aayanverse-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aayanverse)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sudhanshu_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudhanshu-kumar-485309454/)
+[![GitHub followers](https://img.shields.io/github/followers/sudhanshusahu07?style=for-the-badge&logo=github&logoColor=white&label=Follow)](https://github.com/sudhanshusahu07)
+
+</div>
+
+---
+
+<div align="center">
+
+💡 *Have an idea for a bot or an API? Let's build it.*
 
 </div>
 
